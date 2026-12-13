@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Aggrandize Africa brand standard (from the Gamma masterclass deck):
+   red #B8202A, charcoal #1F2328, Space Grotesk + Manrope. */
+@theme {
+  --color-brand: #b8202a;
+  --color-brand-dark: #8f1820;
+  --color-brand-soft: #fbeeee;
+  --color-charcoal: #1f2328;
+  --color-ink: #16191d;
+  --color-muted: #5a616b;
+  --color-line: #e3e5e8;
+  --color-paper: #f6f6f7;
+
+  --font-sans: "Manrope Variable", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Space Grotesk Variable", "Helvetica Neue", Arial, sans-serif;
+
+  --radius-card: 14px;
+}
+
+html {
+  scroll-padding-top: 88px;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
